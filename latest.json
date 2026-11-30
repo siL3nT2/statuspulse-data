@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:45:36.6712323Z",
+  "generatedAt": "2026-11-30T01:00:52.6817593Z",
   "sites": [
     {
       "id": "portfolio",
@@ -7,10 +7,10 @@
       "url": "https://portfjdddomz.netlify.app",
       "state": "up",
       "check": {
-        "time": "2026-11-30T00:45:36.0978105Z",
+        "time": "2026-11-30T01:00:52.2692972Z",
         "ok": true,
         "status": 200,
-        "ms": 623,
+        "ms": 565,
         "error": null
       },
       "uptime": {
@@ -25,10 +25,10 @@
       "url": "https://statuspulse-jdd.netlify.app",
       "state": "up",
       "check": {
-        "time": "2026-11-30T00:45:36.6456858Z",
+        "time": "2026-11-30T01:00:52.665426Z",
         "ok": true,
         "status": 200,
-        "ms": 367,
+        "ms": 348,
         "error": null
       },
       "uptime": {
